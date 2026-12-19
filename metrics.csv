@@ -1,0 +1,7 @@
+timestamp,metric,value_ms,browser,test
+2026-12-19T16:52:01,page_load_time,2191.38,chrome,test_collect_metrics[chrome]
+2026-12-19T16:52:02,form_fill_time,555.43,chrome,test_collect_metrics[chrome]
+2026-12-19T16:52:03,form_response_time,608.73,chrome,test_collect_metrics[chrome]
+2026-12-19T16:52:11,page_load_time,4424.59,firefox,test_collect_metrics[firefox]
+2026-12-19T16:52:11,form_fill_time,232.88,firefox,test_collect_metrics[firefox]
+2026-12-19T16:52:11,form_response_time,461.32,firefox,test_collect_metrics[firefox]

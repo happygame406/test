@@ -1,0 +1,44 @@
+[
+  {
+    "timestamp": "2026-12-19T16:52:01",
+    "metric": "page_load_time",
+    "value_ms": 2191.38,
+    "browser": "chrome",
+    "test": "test_collect_metrics[chrome]"
+  },
+  {
+    "timestamp": "2026-12-19T16:52:02",
+    "metric": "form_fill_time",
+    "value_ms": 555.43,
+    "browser": "chrome",
+    "test": "test_collect_metrics[chrome]"
+  },
+  {
+    "timestamp": "2026-12-19T16:52:03",
+    "metric": "form_response_time",
+    "value_ms": 608.73,
+    "browser": "chrome",
+    "test": "test_collect_metrics[chrome]"
+  },
+  {
+    "timestamp": "2026-12-19T16:52:11",
+    "metric": "page_load_time",
+    "value_ms": 4424.59,
+    "browser": "firefox",
+    "test": "test_collect_metrics[firefox]"
+  },
+  {
+    "timestamp": "2026-12-19T16:52:11",
+    "metric": "form_fill_time",
+    "value_ms": 232.88,
+    "browser": "firefox",
+    "test": "test_collect_metrics[firefox]"
+  },
+  {
+    "timestamp": "2026-12-19T16:52:11",
+    "metric": "form_response_time",
+    "value_ms": 461.32,
+    "browser": "firefox",
+    "test": "test_collect_metrics[firefox]"
+  }
+]
