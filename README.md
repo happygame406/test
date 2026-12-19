@@ -12,7 +12,7 @@
 
 ```bash
 # 1. Клонировать репозиторий
-git clone 
+git clone https://github.com/happygame406/test.git
 cd Project
 
 # 2. Создать и активировать виртуальное окружение
